@@ -1,19 +1,19 @@
 {
- "status": "FINISHED",
+ "status": "TIMED",
  "minute": null,
- "utcDate": "2026-11-28T16:15:00Z",
+ "utcDate": "2026-12-05T19:45:00Z",
  "competition": "Ligue 1",
  "home": {
-  "name": "Angers SCO",
-  "tla": "ANG",
-  "score": 2
- },
- "away": {
   "name": "RC Lens",
   "tla": "RCL",
-  "score": 5
+  "score": null
+ },
+ "away": {
+  "name": "Le Havre",
+  "tla": "HAC",
+  "score": null
  },
  "goals": [],
  "nextMatch": "2026-12-05T19:45:00Z",
- "updated": "2026-11-28T18:32:36.217Z"
+ "updated": "2026-11-29T14:06:00.249Z"
 }
