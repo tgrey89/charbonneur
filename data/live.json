@@ -1,19 +1,19 @@
 {
- "status": "TIMED",
+ "status": "FINISHED",
  "minute": null,
  "utcDate": "2026-12-05T19:45:00Z",
  "competition": "Ligue 1",
  "home": {
   "name": "RC Lens",
   "tla": "RCL",
-  "score": null
+  "score": 0
  },
  "away": {
   "name": "Le Havre",
   "tla": "HAC",
-  "score": null
+  "score": 1
  },
  "goals": [],
- "nextMatch": "2026-12-05T19:45:00Z",
- "updated": "2026-11-29T14:06:00.249Z"
+ "nextMatch": "2026-12-09T20:00:00Z",
+ "updated": "2026-12-05T23:29:44.519Z"
 }
