@@ -1,6 +1,6 @@
 {
- "anyLive": false,
- "updated": "2026-12-05T01:11:35.244Z",
+ "anyLive": true,
+ "updated": "2026-12-05T17:51:34.744Z",
  "rows": [
   {
    "pos": 1,
@@ -22,6 +22,15 @@
   },
   {
    "pos": 3,
+   "club": "Lille",
+   "played": 14,
+   "diff": "+5",
+   "pts": 23,
+   "live": true,
+   "isLens": false
+  },
+  {
+   "pos": 4,
    "club": "Marseille",
    "played": 12,
    "diff": "+9",
@@ -30,19 +39,10 @@
    "isLens": false
   },
   {
-   "pos": 4,
+   "pos": 5,
    "club": "Brest",
    "played": 12,
    "diff": "+8",
-   "pts": 21,
-   "live": false,
-   "isLens": false
-  },
-  {
-   "pos": 5,
-   "club": "Lille",
-   "played": 12,
-   "diff": "+5",
    "pts": 21,
    "live": false,
    "isLens": false
