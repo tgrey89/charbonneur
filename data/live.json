@@ -1,19 +1,19 @@
 {
- "status": "FINISHED",
+ "status": "TIMED",
  "minute": null,
- "utcDate": "2026-12-05T19:45:00Z",
- "competition": "Ligue 1",
+ "utcDate": "2026-12-09T20:00:00Z",
+ "competition": "UEFA Champions League",
  "home": {
   "name": "RC Lens",
   "tla": "RCL",
-  "score": 0
+  "score": null
  },
  "away": {
-  "name": "Le Havre",
-  "tla": "HAC",
-  "score": 1
+  "name": "Bodø/Glimt",
+  "tla": "FK",
+  "score": null
  },
  "goals": [],
  "nextMatch": "2026-12-09T20:00:00Z",
- "updated": "2026-12-05T23:29:44.519Z"
+ "updated": "2026-12-06T13:27:46.608Z"
 }
