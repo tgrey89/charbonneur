@@ -1,6 +1,6 @@
 {
  "anyLive": false,
- "updated": "2026-12-05T23:29:44.519Z",
+ "updated": "2026-12-11T04:27:11.207Z",
  "rows": [
   {
    "pos": 1,
@@ -13,7 +13,7 @@
   },
   {
    "pos": 2,
-   "club": "Paris FC",
+   "club": "Marseille",
    "played": 13,
    "diff": "+10",
    "pts": 24,
@@ -22,6 +22,24 @@
   },
   {
    "pos": 3,
+   "club": "Paris FC",
+   "played": 13,
+   "diff": "+10",
+   "pts": 24,
+   "live": false,
+   "isLens": false
+  },
+  {
+   "pos": 4,
+   "club": "Olympique Lyon",
+   "played": 13,
+   "diff": "+6",
+   "pts": 23,
+   "live": false,
+   "isLens": false
+  },
+  {
+   "pos": 5,
    "club": "Monaco",
    "played": 13,
    "diff": "+5",
@@ -30,7 +48,7 @@
    "isLens": false
   },
   {
-   "pos": 4,
+   "pos": 6,
    "club": "Lille",
    "played": 13,
    "diff": "+5",
@@ -39,25 +57,7 @@
    "isLens": false
   },
   {
-   "pos": 5,
-   "club": "Marseille",
-   "played": 12,
-   "diff": "+9",
-   "pts": 21,
-   "live": false,
-   "isLens": false
-  },
-  {
-   "pos": 6,
-   "club": "Brest",
-   "played": 12,
-   "diff": "+8",
-   "pts": 21,
-   "live": false,
-   "isLens": false
-  },
-  {
-   "pos": 10,
+   "pos": 11,
    "club": "RC Lens",
    "played": 13,
    "diff": "+4",

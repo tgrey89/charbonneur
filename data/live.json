@@ -1,19 +1,19 @@
 {
- "status": "FINISHED",
+ "status": "TIMED",
  "minute": null,
- "utcDate": "2026-12-09T20:00:00Z",
- "competition": "UEFA Champions League",
+ "utcDate": "2026-12-12T19:45:00Z",
+ "competition": "Ligue 1",
  "home": {
-  "name": "RC Lens",
-  "tla": "RCL",
-  "score": 4
+  "name": "Nice",
+  "tla": "NIC",
+  "score": null
  },
  "away": {
-  "name": "Bodø/Glimt",
-  "tla": "FK",
-  "score": 0
+  "name": "RC Lens",
+  "tla": "RCL",
+  "score": null
  },
  "goals": [],
  "nextMatch": "2026-12-12T19:45:00Z",
- "updated": "2026-12-09T23:11:57.269Z"
+ "updated": "2026-12-11T04:27:11.207Z"
 }
