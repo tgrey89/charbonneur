@@ -1,6 +1,6 @@
 {
  "anyLive": false,
- "updated": "2026-12-11T04:27:11.207Z",
+ "updated": "2026-12-11T21:12:44.214Z",
  "rows": [
   {
    "pos": 1,
@@ -57,7 +57,7 @@
    "isLens": false
   },
   {
-   "pos": 11,
+   "pos": 12,
    "club": "RC Lens",
    "played": 13,
    "diff": "+4",
