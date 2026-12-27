@@ -1,19 +1,19 @@
 {
- "status": "FINISHED",
+ "status": "TIMED",
  "minute": null,
- "utcDate": "2026-12-12T19:45:00Z",
+ "utcDate": "2027-01-03T19:45:00Z",
  "competition": "Ligue 1",
  "home": {
-  "name": "Nice",
-  "tla": "NIC",
-  "score": 1
- },
- "away": {
   "name": "RC Lens",
   "tla": "RCL",
-  "score": 2
+  "score": null
+ },
+ "away": {
+  "name": "PSG",
+  "tla": "PSG",
+  "score": null
  },
  "goals": [],
- "nextMatch": null,
- "updated": "2026-12-13T02:46:37.838Z"
+ "nextMatch": "2027-01-03T19:45:00Z",
+ "updated": "2026-12-27T02:53:59.042Z"
 }
